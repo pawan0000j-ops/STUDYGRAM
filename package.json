@@ -1,0 +1,9 @@
+{
+    "name": "studygram-hub",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "postinstall": "cd STUDYGRAM-master && npm install && cd backend && npm install",
+        "dev": "cd STUDYGRAM-master && npm run dev"
+    }
+}
